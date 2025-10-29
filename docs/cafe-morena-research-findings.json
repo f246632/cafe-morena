@@ -1,0 +1,477 @@
+{
+  "research_summary": {
+    "cafe_name": "Café Morena",
+    "location": {
+      "address": "Malplaquetstraße 25",
+      "postal_code": "13347",
+      "district": "Wedding",
+      "city": "Berlin",
+      "country": "Germany",
+      "nearby_landmark": "Near Leopoldplatz"
+    },
+    "critical_finding": "IMPORTANT: There appear to be TWO different Café Morena locations in Berlin - one in Wedding at Malplaquetstraße 25 (13347) and another in Kreuzberg at Wiener Straße 60 (10999). Most online reviews and detailed information reference the Kreuzberg location. The Wedding location has limited information available online.",
+    "research_date": "2025-10-24"
+  },
+
+  "contact_information": {
+    "wedding_location": {
+      "phone": "+49 176 49680041",
+      "email": "cafe-morena@web.de",
+      "website": "cafe-morena.com",
+      "social_media": {
+        "instagram": {
+          "handle": "@cafemorenaberlin",
+          "url": "https://www.instagram.com/cafemorenaberlin/",
+          "followers": "32",
+          "posts": "14",
+          "note": "Limited activity"
+        },
+        "facebook": {
+          "page_name": "Cafe Morena",
+          "url": "https://www.facebook.com/MorenbarXberg/",
+          "likes": "1,625",
+          "checkins": "1,342",
+          "note": "This appears to be primarily for the Kreuzberg location"
+        }
+      }
+    },
+    "kreuzberg_location_reference": {
+      "phone": "+49 30 611 35 78",
+      "address": "Wiener Straße 60, 10999 Berlin"
+    }
+  },
+
+  "business_hours": {
+    "wedding_location": {
+      "monday_to_sunday": "09:00 - 22:00 (varies by day)",
+      "note": "Opens daily at 09:00. Some sources indicate variations: Mon-Wed & Sun 10:00-22:00, Thu-Fri 10:00-24:00, Sat 10:00-22:00",
+      "verification_status": "Multiple conflicting sources - needs verification"
+    },
+    "kreuzberg_location_reference": {
+      "monday_to_friday": "09:00 - 15:00",
+      "saturday": "09:00 - 16:00",
+      "sunday": "10:00 - 16:00"
+    }
+  },
+
+  "ratings_and_reviews": {
+    "google": {
+      "rating": "4.1",
+      "total_reviews": "Not specified in sources",
+      "source": "Multiple online directories"
+    },
+    "tripadvisor": {
+      "rating": "3.6",
+      "total_reviews": "59",
+      "ranking": "#3,338 of 6,994 restaurants in Berlin",
+      "note": "Reviews appear mixed between both locations"
+    },
+    "yelp": {
+      "status": "Listing exists but Kreuzberg location shows as CLOSED",
+      "total_reviews": "106",
+      "photos": "36",
+      "note": "Wedding location has separate listing"
+    },
+    "restaurant_guru": {
+      "overall_rating": "4.1",
+      "breakdown": {
+        "breakfast_quality": "4.5/5",
+        "ambience": "4.3/5",
+        "price_performance": "3.8/5",
+        "hipster_appeal": "4.3/5"
+      }
+    }
+  },
+
+  "customer_reviews": {
+    "note": "Most detailed reviews are for the Kreuzberg location, but general themes apply to the brand",
+    "positive_reviews": [
+      {
+        "source": "TripAdvisor/Online Reviews",
+        "rating": "Positive",
+        "quote": "Mouthwatering breakfast variety, with something for everyone including vegetarian, low carb, meat lovers and sweet tooth options",
+        "themes": ["breakfast variety", "dietary options", "menu diversity"]
+      },
+      {
+        "source": "Multiple sources",
+        "rating": "Positive",
+        "quote": "Many guests point out that the staff is friendly and spectacular service is something clients like here",
+        "themes": ["friendly staff", "good service", "welcoming atmosphere"]
+      },
+      {
+        "source": "Group dining review",
+        "rating": "5/5",
+        "quote": "Wonderful welcome where all 5 diners had different dishes and every dish was excellent",
+        "themes": ["quality food", "group-friendly", "diverse menu"]
+      },
+      {
+        "source": "Local customer",
+        "rating": "Positive",
+        "quote": "Nice friendly neighborhood café with tiles restored from a Moroccan palace",
+        "themes": ["neighborhood atmosphere", "unique decor", "local favorite"]
+      },
+      {
+        "source": "Breakfast reviewer",
+        "rating": "Positive",
+        "quote": "The breakfast menu is popular far beyond the neighborhood boundaries and offers a wide range from continental to Spanish, Italian, Turkish or American variations",
+        "themes": ["international breakfast", "popular destination", "variety"]
+      }
+    ],
+    "critical_reviews": [
+      {
+        "source": "Price-conscious customer",
+        "concern": "A bit expensive for where it's located",
+        "themes": ["pricing", "value for money"]
+      },
+      {
+        "source": "Returning customer",
+        "concern": "Had become touristy with smaller portions for higher prices",
+        "themes": ["portion sizes", "price increases", "changing character"]
+      },
+      {
+        "source": "Breakfast reviewer",
+        "rating": "Average",
+        "quote": "Food and coffee only average though it was affordable and quick",
+        "themes": ["average quality", "quick service", "affordable"]
+      }
+    ]
+  },
+
+  "menu_and_offerings": {
+    "primary_focus": "Breakfast and brunch with international variations",
+    "breakfast_menu": {
+      "styles": [
+        "Continental breakfast",
+        "German Bauernfrühstück (farmer's breakfast)",
+        "Spanish breakfast",
+        "Italian breakfast",
+        "Turkish breakfast",
+        "American breakfast",
+        "Hangover breakfast with pickled herring rolls"
+      ],
+      "special_items": [
+        "Crepe breakfasts",
+        "Set breakfast plates (Italian/Swiss/Spanish options)"
+      ],
+      "dietary_options": [
+        "Vegetarian dishes",
+        "Vegan dishes",
+        "Low carb options",
+        "Sweet options for sweet tooth"
+      ]
+    },
+    "beyond_breakfast": {
+      "lunch_dinner": [
+        "Oversized burgers",
+        "Sandwiches",
+        "Pasta",
+        "Daily specials (Wochenkarte)",
+        "German cuisine dishes"
+      ]
+    },
+    "beverages": {
+      "coffee": [
+        "Organic coffee",
+        "Espresso - €2.60 (Berlin average)",
+        "Cappuccino - €3.70 (Berlin average)"
+      ],
+      "other": [
+        "Organic tea",
+        "Wine",
+        "Bar drinks"
+      ]
+    },
+    "pricing": {
+      "price_range": "€10-€20 per person (based on similar Berlin cafes)",
+      "breakfast_average": "€8-€15",
+      "coffee_range": "€2-€4",
+      "note": "Described as 'a bit expensive' by some reviewers but within standard Berlin cafe pricing"
+    },
+    "payment_methods": {
+      "accepted": ["Cash"],
+      "note": "Cash only based on available sources"
+    }
+  },
+
+  "unique_selling_points": {
+    "heritage": "40 years in operation in Berlin (based on Kreuzberg location reference)",
+    "atmosphere": [
+      "Neighborhood pub/cafe (Kiezkneipe)",
+      "Friendly, welcoming atmosphere",
+      "Smoking establishment (Raucherkneipe) - note: this may vary by location",
+      "Community gathering place"
+    ],
+    "decor": [
+      "Moroccan mosaic wall tiles (from a palace)",
+      "Central bar with barstool seating",
+      "Authentic, local character"
+    ],
+    "cuisine_focus": "German cuisine with international breakfast influences",
+    "community_involvement": "Hosts community events including lock picking workshops and gaming events"
+  },
+
+  "competitor_analysis": {
+    "wedding_district_competitors": [
+      {
+        "name": "Oeuf",
+        "address": "Reinickendorfer Str. 110",
+        "specialty": "US-American and French fusion brunch",
+        "price_range": "€10-€15+",
+        "signature_dish": "Croque-Chêvrou",
+        "differentiator": "French-American fusion focus"
+      },
+      {
+        "name": "Yildiz Cafe Gözleme Frühstücksparadies",
+        "specialty": "Traditional Turkish breakfast",
+        "price_range": "Budget-friendly",
+        "differentiator": "Authentic Istanbul-style breakfast, gözleme specialist"
+      },
+      {
+        "name": "Geh Veg",
+        "specialty": "Vegan café and brunch",
+        "price_range": "€5-€10",
+        "unique_features": "18 vegan & soy-free ice cream flavors, smoothies, bowls",
+        "differentiator": "100% vegan focus"
+      },
+      {
+        "name": "Café Señorita Ploff",
+        "specialty": "Latin American café",
+        "signature_items": "Empanadas, cakes, Eggs Benedict, Latino Brunch",
+        "atmosphere": "Plants, books, natural lighting, homey furniture",
+        "differentiator": "Latin American specialties, cozy aesthetic"
+      },
+      {
+        "name": "MARS",
+        "specialty": "Classic brunch plates",
+        "signature_items": "French toast, yogurt with granola",
+        "unique_features": "Lovely patio area",
+        "differentiator": "Outdoor seating, classic brunch focus"
+      }
+    ],
+    "wedding_district_insights": {
+      "pricing": "Generally less expensive than Berlin's central districts",
+      "crowd_level": "Less crowded than Mitte, Kreuzberg, or Prenzlauer Berg",
+      "quality": "High quality despite lower prices",
+      "diversity": "Multicultural food scene - Turkish, Latin American, French, American, German",
+      "trend": "Steadily gaining popularity with artists, students, and young professionals"
+    },
+    "cafe_morena_competitive_position": {
+      "strengths": [
+        "40-year heritage and established reputation",
+        "Broadest international breakfast menu variety",
+        "Authentic neighborhood atmosphere",
+        "Unique Moroccan palace tile decor",
+        "Serves breakfast, lunch, and dinner (extended offerings)",
+        "Bar component for evening drinks"
+      ],
+      "opportunities": [
+        "Limited online presence compared to competitors",
+        "Could enhance Instagram marketing (only 32 followers, 14 posts)",
+        "No online ordering system identified",
+        "Wedding location information sparse - opportunity to establish stronger digital presence"
+      ],
+      "challenges": [
+        "Perception of being 'a bit expensive' for the neighborhood",
+        "Mixed reviews on food quality consistency",
+        "Smoking establishment may limit family appeal",
+        "Confusion between Wedding and Kreuzberg locations online"
+      ]
+    }
+  },
+
+  "website_design_recommendations": {
+    "essential_sections": [
+      "Home - Hero section with high-quality cafe photos",
+      "Menu - Interactive breakfast variations with photos and prices",
+      "About Us - 40-year heritage story, Moroccan tile history",
+      "Location & Hours - Both locations if applicable, interactive map",
+      "Contact - Phone, email, reservation options",
+      "Gallery - Showcase food, atmosphere, community events"
+    ],
+    "2025_design_trends_to_implement": {
+      "visual_style": [
+        "Bold, warm color palette (oranges, browns, warm yellows) to convey coffee/breakfast warmth",
+        "Scrapbook-style elements with layered designs for authentic, artisan feel",
+        "High-quality food photography with natural lighting",
+        "Full-page hero header with immersive cafe atmosphere photo"
+      ],
+      "interactive_elements": [
+        "Hover effects on menu items showing larger images",
+        "Dynamic cursor interaction",
+        "Smooth scroll animations",
+        "Interactive menu categories (Continental, Spanish, Turkish, etc.)",
+        "Tooltip elements for dietary information (vegan, vegetarian symbols)"
+      ],
+      "functionality": [
+        "Mobile-first responsive design (70% of cafe customers browse on smartphones)",
+        "Fast loading times with optimized images",
+        "Online reservation system integration",
+        "Click-to-call phone number buttons",
+        "Embedded Google Maps for easy directions",
+        "Email newsletter signup for weekly specials",
+        "Social media feed integration (Instagram)"
+      ],
+      "accessibility": [
+        "High contrast text for readability",
+        "Keyboard navigation support",
+        "ARIA labels for screen readers",
+        "Alternative text for all images",
+        "Multilingual support (German/English minimum)"
+      ],
+      "sustainability": [
+        "Optimized images to reduce energy consumption",
+        "Minimal plugins for faster loading",
+        "Green web hosting",
+        "Highlight organic coffee and sustainable practices"
+      ]
+    },
+    "content_priorities": [
+      "Clear, enticing breakfast menu with prices and descriptions",
+      "Story of 40-year heritage and Moroccan tile origins",
+      "High-quality photos of signature dishes",
+      "Customer testimonials and reviews",
+      "Community event calendar",
+      "Barista/staff profiles for personal connection",
+      "Coffee sourcing story (organic emphasis)"
+    ],
+    "technical_features": [
+      "Schema markup for local business SEO",
+      "Google My Business integration",
+      "Open Graph tags for social media sharing",
+      "Fast page load speed (<3 seconds)",
+      "HTTPS security",
+      "Cookie consent compliance (GDPR)",
+      "Analytics integration (Google Analytics or privacy-focused alternative)"
+    ]
+  },
+
+  "berlin_cafe_market_context": {
+    "pricing_standards_2025": {
+      "coffee": "€2-€4 (Cappuccino: €3.70, Espresso: €2.60)",
+      "breakfast_bakery": "€4-€10",
+      "breakfast_cafe": "€12-€25 per person",
+      "pastries": "€1-€3"
+    },
+    "customer_expectations": [
+      "Quality over quantity",
+      "Authentic, local atmosphere",
+      "Dietary flexibility (vegan, vegetarian options)",
+      "Good coffee (specialty/organic preferred)",
+      "Instagram-worthy presentation",
+      "Fast WiFi for working",
+      "Mobile ordering/payment options"
+    ],
+    "market_trends": [
+      "Sustainability and organic ingredients emphasized",
+      "Plant-based options increasingly expected",
+      "Neighborhood cafes preferred over chains",
+      "Community gathering spaces valued",
+      "Work-friendly spaces with laptop seating",
+      "Craft coffee and specialty roasts standard"
+    ]
+  },
+
+  "data_gaps_identified": [
+    {
+      "gap": "Limited specific information about Wedding location (Malplaquetstraße 25)",
+      "impact": "High",
+      "recommendation": "Conduct on-site visit or direct contact to verify hours, menu, and current operations"
+    },
+    {
+      "gap": "No verified customer reviews specifically for Wedding location",
+      "impact": "High",
+      "recommendation": "Collect testimonials from Wedding location customers, encourage Google/TripAdvisor reviews"
+    },
+    {
+      "gap": "Current menu with exact prices not available online",
+      "impact": "High",
+      "recommendation": "Create digital menu with current pricing for website"
+    },
+    {
+      "gap": "No information about online ordering or delivery partnerships",
+      "impact": "Medium",
+      "recommendation": "Investigate Lieferando, Uber Eats, or direct ordering system"
+    },
+    {
+      "gap": "Dietary information (allergens, vegan options) not detailed",
+      "impact": "Medium",
+      "recommendation": "Create detailed dietary information for menu items"
+    },
+    {
+      "gap": "No professional food photography identified",
+      "impact": "Medium",
+      "recommendation": "Commission professional food photography for website and marketing"
+    },
+    {
+      "gap": "Email address and website may not be active/updated",
+      "impact": "High",
+      "recommendation": "Verify current digital contact points and establish active website"
+    },
+    {
+      "gap": "Social media presence very limited (32 Instagram followers)",
+      "impact": "Medium",
+      "recommendation": "Develop social media strategy, regular posting schedule, engagement campaigns"
+    }
+  ],
+
+  "next_steps_recommendations": [
+    {
+      "priority": "Critical",
+      "action": "Verify Wedding location current operations",
+      "details": "Confirm business hours, menu, contact information through site visit or phone call"
+    },
+    {
+      "priority": "Critical",
+      "action": "Obtain current menu with prices",
+      "details": "Get complete breakfast, lunch, dinner menus with current pricing and dietary information"
+    },
+    {
+      "priority": "Critical",
+      "action": "Commission professional photography",
+      "details": "Hire photographer for food, interior, and atmosphere shots for website and marketing"
+    },
+    {
+      "priority": "High",
+      "action": "Establish strong Google My Business presence",
+      "details": "Claim/update GMB listing, add photos, hours, menu, encourage reviews"
+    },
+    {
+      "priority": "High",
+      "action": "Develop website with 2025 design trends",
+      "details": "Create mobile-first, accessible website with menu, story, online ordering capability"
+    },
+    {
+      "priority": "High",
+      "action": "Build social media strategy",
+      "details": "Regular Instagram posts, engage with Wedding community, food photography, story features"
+    },
+    {
+      "priority": "Medium",
+      "action": "Collect and showcase customer testimonials",
+      "details": "Gather reviews, create testimonial section on website, respond to online reviews"
+    },
+    {
+      "priority": "Medium",
+      "action": "Implement online ordering/reservation system",
+      "details": "Integrate booking system for reservations, consider online ordering for takeaway"
+    },
+    {
+      "priority": "Medium",
+      "action": "Clarify brand positioning",
+      "details": "Define what makes Café Morena unique in competitive Wedding breakfast scene"
+    }
+  ],
+
+  "sources": [
+    "https://www.offen.net/berlin/cafe-morena-wedding-JW27JB/",
+    "https://onlinestreet.de/poi/aXlFMXZLMlFDaWZWSm1acG5RWmxlQT09",
+    "https://restaurantguru.com/Cafe-Morena-Berlin",
+    "https://www.tripadvisor.com/Restaurant_Review-g187323-d695550-Reviews-Cafe_Bar_Morena-Berlin.html",
+    "https://www.top10berlin.de/en/cat/eating-257/trendy-breakfast-places-2975/cafe-bar-morena-4509",
+    "https://www.instagram.com/cafemorenaberlin/",
+    "https://www.facebook.com/MorenbarXberg/",
+    "https://de.foursquare.com/v/café-morena/535870f7498e163803493af8",
+    "https://berlin.hungerunddurst.com/item/cafe-bar-in-wedding-cafe-morena/",
+    "https://www.yelp.de/biz/cafe-morena-berlin-3"
+  ]
+}
